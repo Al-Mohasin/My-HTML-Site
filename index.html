@@ -1,0 +1,1063 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="বাংলা ভাষায় HTML শেখার পূর্ণাঙ্গ টিউটোরিয়াল।">
+  <title>HTML শেখা Step by Step | বাংলা টিউটোরিয়াল</title>
+  <!--
+  <style>
+     body {
+      font-family: "Noto Sans Bengali", Arial, sans-serif;
+      font-size: 40 px;
+      background: #f5f5f5;
+      margin: 20px;
+      margin-left: 50px;
+      margin-bottom: 200px;
+      line-height: 1.3;
+    }
+
+    header {
+      background: #0078D7;
+      color: white;
+      padding: 2px;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    section {
+      background: white;
+      margin: 20px 0;
+      padding: 15px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      color: #181818;
+      border-bottom: 2px solid #ddd;
+      padding-bottom: 5px;
+    }
+
+    code {
+      background: #eee;
+      padding: 2px 6px;
+      border-radius: 5px;
+      color: #333;
+    }
+
+    .output {
+      background: #fafafa;
+      border: 1px solid #ddd;
+      padding: 10px;
+      margin-top: 8px;
+      border-radius: 6px;
+    }
+
+    .tag-box {
+      margin-bottom: 25px;
+    }
+  </style> -->
+
+  <!-- sutonny font -->
+  <style>
+    @font-face {
+      font-family: 'SutonnyOMJ';
+      src: url('SutonnyOMJ-Regular.ttf') format('truetype');
+    }
+
+    body {
+      font-family: 'SutonnyOMJ', sans-serif;
+      font-size: 20px;
+      margin-left: 20px;
+      margin-bottom: 200px;
+      line-height: 1.3;
+    }
+
+    header {
+      background: #0078D7;
+      color: white;
+      padding: 2px;
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    p {
+      margin: 0px;
+      margin-top: 10px;
+      /* color: rgb(220, 28, 28); */
+      color: rgb(63, 62, 62);
+      font-weight: bold;
+      font-size: 22px;
+    }
+
+    code {
+      font-size: 18px;
+      font-weight: bold;
+      color: black;
+      background-color: rgb(250, 250, 95);
+      padding-left: 5px;
+      padding-right: 5px;
+      border-radius: 15px;
+    }
+
+    span {
+      margin-left: 50px;
+      display: block;
+      color: black;
+      background: rgb(222, 252, 234);
+      font-size: 20px;
+      padding: 5px;
+      padding-left: 7px;
+      font-weight: 500;
+      border-radius: 8px;
+      line-height: 28px;
+    }
+
+    seo {
+      background-color: rgb(227, 222, 243);
+      padding: 3px;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    .extra-tips {
+      background-color: rgb(227, 222, 243);
+      padding: 5px;
+      border-radius: 8px;
+    }
+
+    small {
+      color: red;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    h3 {
+      color: rgb(0, 0, 225);
+    }
+
+    strong {
+      color: rgb(90, 5, 170);
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    .attribute-seo {
+      margin-left: 30px;
+      display: block;
+      margin-bottom: -12px;
+    }
+  </style>
+
+</head>
+
+<body>
+  <header>
+    <h2>💻 HTML শেখার পূর্ণ ইনডেক্স ফাইল </h2>
+  </header>
+
+  <!-- ========== CATEGORYWISE TAGS SECTION ========== -->
+  <h4>বর্তমানে (HTML5 version অনুযায়ী, deprecated/obsolete ট্যাগ বাদ দিয়ে) প্রায় 110+ active / ব্যবহারযোগ্য
+    ট্যাগ আছে। </h4>
+  <p style="color: black;">
+    ট্যাগগুলোর ব্যবহারিক শ্রেণীবিভাগ : HTML ট্যাগগুলোকে ব্যবহারিক দিক থেকে মোটামুটি ১২টি ক্যাটাগরিতে ভাগ করা যায়। <br>
+    1: Structure & Document Tags (গঠনমূলক ট্যাগ) -- ওয়েব পেজের মূল কাঠামো তৈরি করতে ব্যবহৃত হয়। <br>
+    --- <code>html, head, title, mete <small>(st)</small>, link <small>(st)</small>, style, script, base
+      <small>(st)</small>, body</code> <br>
+    2: Semantic & Layout Tags -- গঠন ও অর্থপূর্ণ সেকশন <br>
+    --- <code>header, footer, main, section, article, aside, div, span, details, summary</code> <br>
+    3: Text & Formatting Tags -- টেক্সট ও ফরম্যাটিং ট্যাগ, টেক্সট কন্ট্রোল <br>
+    --- <code>p, b, strong, i, em, mark, small, del, ins, sub, sup, u, abbr, cite, q, blockquote, code, pre, kdb,
+      samp</code><br>
+    4: Link & Navigation Tags <br>
+    --- <code>a, nav</code> <br>
+    5: Media, Image & Embedded Content <br>
+    --- <code>img <small>(st)</small>, audio, video, source <small>(st)</small>, track, iframe, embed
+      <small>(st)</small>, object, picture, figcaption, figure</code> <br>
+    6: Lists -- তালিকা সম্পর্কিত ট্যাগ <br>
+    --- <code>ul, ol, li, dl, dt, dd</code> <br>
+    7: Table Tags -- টেবিল সম্পর্কিত <br>
+    --- <code>table, tr, td, th, thead, tbody, tfoot, caption, col <small>(st)</small>, colgroup</code> <br>
+    8: Form & Input Tags -- ফর্ম ও ইনপুট সম্পর্কিত <br>
+    --- <code>form, input, textarea,</code> <br>
+    9: Style & Interaction Tags -- স্টাইল/ইন্টার‍্যাকশন <br>
+    --- <code>style, script, noscript</code> <br>
+    10: Metadata & SEO Tags -- মেটা ডেটা <br>
+    --- <code>meta <small>(st)</small>, base <small>(st)</small>, title, link <small>(st)</small></code> <br>
+    11: Interactive & Web Components -- অ্যাডভান্সড ইন্টার‍্যাকশন <br>
+    --- <code>dialog, menu, menuitem, template, slot</code>
+  </p>
+  <hr>
+
+  <h2>HTML tag Details ::</h2>
+  <!-- ================================================================================== -->
+  <!-- =========== (1) -- Structure & Document Tags ===================================== -->
+  <!-- ================================================================================== -->
+  <div class="Structure&DocumentTags">
+    <h3><u> (1) -- Structure & Document Tags (গঠনমূলক ট্যাগ) -- ওয়েব পেজের মূল কাঠামো তৈরি করতে ব্যবহৃত হয়। </u></h3>
+    <!-- html tag -->
+    <p>
+      01. <code>&lt;html&gt; ... &lt;/html&gt;</code> <strong>HyperText Markup Language (গঠন ও উপস্থাপনাকে নির্ধারণ করার
+        ভাষা) </strong> ----- পুরো HTML ডকুমেন্টের মূল ট্যাগ । পুরো HTML ডকুমেন্টকে ঘিরে
+      রাখে । পুরো HTML ডকুমেন্টের মূল কাঠামো । <br>
+      <span>
+        lang="en" বা lang="bn" --- <seo>SEO :পুরো ওয়েবপেজ কোন ভাষায় লেখা হয়েছে তা lang দিয়ে জানায়।</seo> <code>&lt;html
+          lang="bn" &gt;</code> <br>
+        dir="ltr" --- (left-to-right--default) বা rtl (right-to-left -- আরবি বা উর্দুর মতো ভাষায় ডান থেকে বামে পড়া হয়।)
+        দিয়ে টেক্সট দিক নির্ধারণ করা যায়। <br>
+        xmlns="..." --- XML namespace নির্ধারণে ব্যবহৃত হয় (XHTML বা SVG এ) <code>&lt;html
+          xmlns="http://www.w3.org/1999/xhtml" &gt;</code>
+      </span>
+    </p>
+    <!-- head tag -->
+    <p>
+      02. <code>&lt;head&gt; ... &lt;/head&gt;</code> ----- মেটা তথ্য, টাইটেল, লিংক ইত্যাদি রাখে । ওয়েবপেজের মেটাডেটা
+      অংশ
+      ধারণ করে।
+      ওয়েবপেজের তথ্য, সেটিং, শিরোনাম ইত্যাদি রাখে (যা ব্রাউজারে দেখা যায় না) । এর মধ্যে থাকে title, meta, link, style,
+      script ইত্যাদি tag।
+    </p>
+    <!-- title tag -->
+    <p>
+      03. <code>&lt;title&gt; ... &lt;/title&gt;</code> <strong>Title (শিরোনাম) </strong> ----- <seo>SEO : ওয়েবপেজের
+        টাইটেল নির্ধারণ করে (ব্রাউজারের ট্যাবে দেখা যায়)। সার্চ রেজাল্টে টাইটেল দেখায় (৬০ অক্ষরের মধ্যে রাখা ভালো) ।
+        কিওয়ার্ডসহ আকর্ষণীয় করা উচিত।</seo>
+    </p>
+    <!-- meta tag -->
+    <p>
+      04. <code>&lt;meta&gt;</code> <strong>Meta (অবস্থান পরিবর্তনসূচক) </strong> ----- <seo>SEO : এটি SEO-র জন্য
+        অত্যন্ত গুরুত্বপূর্ণ — বিশেষ করে description, keywords, viewport ট্যাগ। ওয়েবপেজ সম্পর্কিত মেটাডেটা দেয় (যেমন
+        SEO, charset, description)। ট্যাগটা ছোট হলেও HTML-এর সবচেয়ে গুরুত্বপূর্ণ ট্যাগগুলোর একটি, কারণ এটি পুরো ওয়েবপেজ
+        সম্পর্কে ব্রাউজার, সার্চ
+        ইঞ্জিন, এবং সোশ্যাল মিডিয়া-কে তথ্য দেয়।</seo> meta ট্যাগ HTML ডকুমেন্টের “metadata” ধারণ করে — মানে হলো ওয়েবপেজ
+      সম্পর্কে অতিরিক্ত তথ্য যা ব্রাউজারে সরাসরি দেখা যায় না, কিন্তু SEO, ভাষা, ও পেজ লোডিংয়ে খুব গুরুত্বপূর্ণ। এটা
+      সাধারণত head tag এর মধ্যে থাকে।
+      <span>
+        charset="UTF-8" --- ওয়েবপেজে কোন এনকোডিং সিস্টেম (character encoding) ব্যবহার করা হবে তা নির্ধারণ করে।
+        এনকোডিং ঠিক না থাকলে বাংলা বা অন্যান্য ভাষা বিকৃতভাবে দেখাবে। UTF-8 হলো ইউনিভার্সাল এনকোডিং সিস্টেম, যা সব ভাষার
+        অক্ষর (বাংলা, ইংরেজি, আরবি, চীনা ইত্যাদি) সঠিকভাবে প্রদর্শন করতে পারে। তুমি যদি
+        charset="ANSI" ব্যবহার করো, তাহলে বাংলা বিকৃত হয়ে যাবে।
+        <br>
+        name="..." --- ওয়েবপেজের “নামভিত্তিক তথ্য” বা “meta data property” নির্ধারণ করে। সাধারণত সার্চ ইঞ্জিন
+        (Google, Bing) ও সোশ্যাল মিডিয়া এই তথ্য ব্যবহার করে।
+        <br>
+        content="..." --- এটি name, http-equiv, বা অন্য অ্যাট্রিবিউটের মান দেয়ার জন্য ব্যবহৃত হয়। অর্থাৎ এটি “তথ্যের
+        মান”
+        ধারণ করে। এখানে content = তথ্যের আসল ডেটা। তাই এটি সবসময় name বা http-equiv এর সাথে কাজ করে।
+        <span>
+          Example -- <code>&lt;meta name="description" content="এটি একটি বাংলা শিক্ষা বিষয়ক ওয়েবসাইট।"&gt;</code>
+          name="description" -- <seo>SEO : ওয়েবপেজের সংক্ষিপ্ত বর্ণনা (SEO এর জন্য খুব গুরুত্বপূর্ণ) । সার্চ রেজাল্টে
+            পেজের সংক্ষিপ্ত
+            বিবরণ দেখায় । </seo>
+          <br>
+          Example -- <code>&lt;meta name="keywords" content="বাংলা, শিক্ষা, html, ওয়েব ডেভেলপমেন্ট"&gt;</code>
+          name="keywords" -- <seo>SEO : ওয়েবপেজে ব্যবহৃত মূল কীওয়ার্ড (SEO পুরনো পদ্ধতি, এখন তেমন ব্যবহৃত হয় না) ।
+          </seo>
+          <br>
+          Example -- <code>&lt;meta name="author" content="Al-Mohasim"&gt;</code> name="author" -- পেজটি কে তৈরি করেছে
+          তা
+          নির্দেশ করে ।
+          <br>
+          Example -- <code>&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;</code>
+          name="viewport" -- <seo>SEO : মোবাইল ও রেসপন্সিভ ডিজাইন নিয়ন্ত্রণ করে ।</seo>
+          <br>
+          Example -- <code>&lt;meta name="robots" content="index, follow"&gt;</code> name="robots" --
+          সার্চ ইঞ্জিন পেজটি ইনডেক্স করবে কি না তা জানায় ।
+          <br>
+          এখানে name → কী তথ্য দিচ্ছ, আর content → সেই তথ্যের মান বা বিবরণ।
+        </span>
+        http-equiv="..." --- এই অ্যাট্রিবিউটটি ওয়েব সার্ভার বা ব্রাউজারকে বিশেষ নির্দেশ দেয় — যেন নির্দিষ্ট “HTTP
+        header”
+        এর মতো আচরণ করে। অর্থাৎ, এটি HTML থেকে ব্রাউজারে নির্দেশ পাঠায়।
+        <span>
+          Example -- <code>&lt;meta http-equiv="refresh" content="5; url=https://www.example.com""&gt;</code> মানে হলো,
+          ৫
+          সেকেন্ড পর
+          পেজটি স্বয়ংক্রিয়ভাবে ওই URL-এ চলে যাবে। <br>
+          Example -- <code>&lt;meta http-equiv="X-UA-Compatible" content="IE=edge"&gt;</code> Internet Explorer-কে বলছে
+          —
+          আধুনিক মোডে
+          (edge mode) পেজটি চালাও। <br>
+          http-equiv="X-UA-Compatible" -- ইন্টারনেট এক্সপ্লোরারের জন্য ব্রাউজার কম্প্যাটিবিলিটি নির্ধারণ করে ।<br>
+          http-equiv="cache-control" -- ব্রাউজারকে ক্যাশ (cache) সংরক্ষণ করতে বলবে কি না তা নির্ধারণ করে
+        </span>
+        scheme="..." -- name ও content এর মধ্যে সম্পর্ক ব্যাখ্যা করে (পুরনো, খুব কম ব্যবহৃত) ।
+        <br>
+        property="..." -- সোশ্যাল মিডিয়া শেয়ারিংয়ের জন্য ব্যবহৃত হয় (যেমন Open Graph, Facebook, Twitter ইত্যাদিতে)
+        <span>
+          উদাহরণ (Facebook বা WhatsApp-এ শেয়ার করার সময় ব্যবহৃত) <br>
+          <code>&lt;meta property="og:title" content="বাংলা ওয়েবপেজ শেখার গাইড"&gt;</code> <br>
+          <code>&lt;meta property="og:description" content="HTML, CSS, এবং বাংলা ওয়েব টেকনোলজি নিয়ে শেখা।"&gt;</code>
+          <br>
+          <code>&lt;meta property="og:image" content="https://example.com/cover.jpg"&gt;</code> <br>
+          <code>&lt;meta property="og:url" content="https://example.com"&gt;</code> <br>
+          <seo>SEO : সোশ্যাল মিডিয়া বা গুগল রিচ রেজাল্টে উন্নতি আনে । এগুলো Open Graph Meta Tags, যা সোশ্যাল মিডিয়ায়
+            শেয়ার করলে সুন্দর Preview দেখায়। </seo>
+        </span>
+      </span>
+    </p>
+    <!-- link tag -->
+    <p>
+      05. <code>&lt;link&gt;</code> <strong>Link (সংযোগ) </strong> ----- Link ট্যাগ ব্যবহার করা হয় HTML ডকুমেন্টকে
+      বাহ্যিক রিসোর্সের সঙ্গে যুক্ত (link) করতে। CSS, favicon বা অন্য বাহ্যিক রিসোর্স পেজে যুক্ত করতে ব্যবহৃত হয় । Link
+      Tag হলো Canonical (আনুশাসনিক, ধর্মসম্মত) Tag । Canonical tag হলো এমন একটি লিংক রেফারেন্স যা সার্চ ইঞ্জিনকে জানায় —
+      “এই পেজের আসল বা প্রধান ভার্সন কোনটি।” সাধারণভাবে link ট্যাগটি head সেকশনের ভিতরে থাকে। <br>
+      <seo>SEO : CSS ও favicon সংযোগ সাইটের লোড স্পিড ও ব্র্যান্ডিং উন্নত করে।</seo>
+      <span>
+        * <code>rel</code> = Relationship বোঝায় — HTML ডকুমেন্ট এবং লিঙ্ক করা রিসোর্সের মধ্যে সম্পর্ক। যেমন:
+        stylesheet, icon, canonical, alternate, ইত্যাদি। <br>
+        Example -- <code>rel + href</code> = <code>&lt;link rel="stylesheet" href="style.css"&gt;</code> = HTML
+        ডকুমেন্টকে CSS ফাইলের সাথে যুক্ত করে। <br>
+        <seo class="attribute-seo">SEO : খুব গুরুত্বপূর্ণ; বিশেষত rel="canonical" এবং rel="alternate" SEO তে সরাসরি
+          প্রভাব ফেলে। এটি SEO-তে পরোক্ষভাবে সাহায্য করে, কারণ পেজ লোড দ্রুত হয় ও ইউজার এক্সপেরিয়েন্স
+          বাড়ে।</seo> <br>
+
+        * <code>href</code> = লিঙ্ক করা রিসোর্সের URL (path) নির্ধারণ করে। <br>
+        Example -- <code>rel + href = </code> <br>
+        Example-1 -- <code>&lt;link rel="stylesheet" href="style.css"&gt;</code> = HTML ডকুমেন্টকে CSS ফাইলের সাথে যুক্ত
+        করে। <br>
+        Example-2 -- <code>&lt;link rel="canonical" href="https://example.com/"&gt;</code> = Canonical (ধর্মসম্মত) url
+        নির্ধারণ করা <br>
+        <seo class="attribute-seo">SEO : ডুপ্লিকেট কনটেন্ট সমস্যা প্রতিরোধ করে — SEO তে খুবই গুরুত্বপূর্ণ। সার্চ
+          ইঞ্জিনকে জানায়, কোন URL আসল বা প্রধান ভার্সন।</seo> <br>
+
+        Example-3 -- <code>&lt;link rel="stylesheet" href="style.css"&gt;</code> <br>
+        <seo class="attribute-seo">SEO : সার্চ ইঞ্জিনকে সঠিক ফাইল ও সম্পর্কিত রিসোর্স নির্দেশ করে। এটি SEO-তে পরোক্ষভাবে
+          সাহায্য করে, কারণ পেজ লোড দ্রুত হয় ও ইউজার এক্সপেরিয়েন্স বাড়ে।</seo> <br>
+
+        * <code>type</code> = সংযুক্ত ফাইলের MIME টাইপ নির্ধারণ করে। যেমন: text/css <br>
+        Example -- <code>rel + href + type</code> = <code>&lt;link rel="stylesheet" href="print.css"
+          type="text/css"&gt;</code> = type দিয়ে MIME টাইপ বোঝানো হয়। <br>
+        Example -- <code>&lt;link rel="icon" href="favicon.ico" type="image/x-icon"&gt;</code><br>
+        <seo class="attribute-seo">SEO : রিসোর্স টাইপ বোঝাতে সহায়তা করে; তবে আধুনিক ব্রাউজারে এটি ঐচ্ছিক।</seo>
+        <br>
+
+        * <code>media</code> = কোন মিডিয়ায় (যেমন: screen, print, all) লিঙ্কটি কার্যকর হবে তা নির্ধারণ করে। ওয়েবসাইটের
+        favicon বা অ্যাপ আইকন নির্ধারণ করে। media ব্যবহার করা হয় আলাদা ডিভাইস বা স্ক্রিন অনুযায়ী স্টাইল প্রয়োগ করতে।<br>
+        Example -- <code>&lt;link rel="stylesheet" href="mobile.css" media="screen and
+          (max-width:600px)"&gt;</code> <br>
+        Example -- <code>&lt;link rel="stylesheet" href="print.css" media="print"&gt;</code> <br>
+        <seo class="attribute-seo">SEO : Responsive design-এর জন্য এটি গুরুত্বপূর্ণ। পরোক্ষভাবে ইউজার এক্সপেরিয়েন্স
+          উন্নত করে।</seo> <br>
+
+
+        * <code>sizes</code> (for icons) = শুধুমাত্র rel="icon" বা rel="apple-touch-icon" এর ক্ষেত্রে ব্যবহৃত হয়;
+        আইকনের সাইজ
+        নির্ধারণ করে। <br>
+        <code>&lt;link rel="icon" href="favicon-32x32.png" sizes="32x32" type="image/png"&gt;</code> <br>
+        <code>&lt;link rel="apple-touch-icon" href="apple-icon-180.png" sizes="180x180"&gt;</code> <br>
+        <seo class="attribute-seo">SEO : favicon ও app icon seo-তে ব্র্যান্ড পরিচিতি বাড়ায়। ব্র্যান্ড ভিজিবিলিটি ও SEO
+          click-through rate উন্নত করে।</seo> <br>
+        Apple Touch Icon-- <code>&lt;link rel="apple-touch-icon" href="apple-icon.png" sizes="180x180"&gt;</code> =
+        iOS ডিভাইসে হোম স্ক্রিন আইকন হিসেবে ব্যবহৃত হয়।<br>
+        <seo class="attribute-seo">SEO : ব্র্যান্ড ভিজিবিলিটি উন্নত করে।</seo> <br>
+
+        * <code>hreflang</code> = নির্দিষ্ট লিঙ্কের ভাষা (language) কোড নির্ধারণ করে। Alternate Language পেজ যুক্ত
+        করা<br>
+        Example-- <code>&lt;link rel="alternate" hreflang="en"
+          href="https://example.com/en/"&gt;</code> = একাধিক ভাষার পেজের মধ্যে সম্পর্ক স্থাপন করে।<br>
+        Example-- <code>&lt;link rel="alternate" hreflang="bn"
+          href="https://example.com/bn/"&gt;</code> = একাধিক ভাষার পেজের মধ্যে সম্পর্ক স্থাপন করে।<br>
+        <seo class="attribute-seo">SEO : Multilingual SEO তে ব্যবহৃত হয় (rel="alternate" এর সাথে)। seo তে অত্যন্ত
+          গুরুত্বপূর্ণ।</seo> <br>
+
+        * <code>title</code> = রিসোর্স সম্পর্কিত অতিরিক্ত তথ্য বা টুলটিপ হিসেবে ব্যবহৃত হয়। এটি ব্রাউজার বা ডেভেলপারদের
+        জন্য তথ্য দেয়।<br>
+        Example-- <code>&lt;link rel="stylesheet" href="style.css" title="Main Theme"&gt;</code> <br>
+        <seo class="attribute-seo">SEO : সরাসরি SEO তে প্রভাব ফেলে না, তবে accessibility উন্নত করে।</seo> <br>
+
+        * <code>as</code> = rel="preload" বা "prefetch" এর সাথে ব্যবহৃত হয়; রিসোর্স টাইপ নির্ধারণ করে। ব্রাউজারকে আগেই
+        রিসোর্স লোড করতে বলে → দ্রুত লোডিং।<br>
+        Preload রিসোর্স-- <code>&lt;link rel="preload" href="main.css" as="style"&gt;</code><br>
+        Prefetch রিসোর্স-- <code>&lt;link rel="prefetch" href="next-page.html" as="document"&gt;</code><br>
+        <seo class="attribute-seo">SEO : Google PageSpeed স্কোর উন্নত করে → SEO Boost। Core Web Vitals উন্নত করে → SEO
+          তে সরাসরি ইতিবাচক প্রভাব। </seo> <br>
+
+        * <code>crossorigin</code> = Cross-Origin বাহ্যিক রিসোর্সে নীতি প্রয়োগ করে। যেমন: anonymous বা use-credentials
+        <br>
+        * <code>integrity</code> = ফাইলের কনটেন্ট যাচাই করতে Subresource Integrity (SRI) হ্যাশ নির্ধারণ করে। <br>
+        Example--
+        <code>&lt;link
+          rel="stylesheet"
+          href="https://cdn.example.com/styles.css"
+          integrity="sha384-AeZP..."
+          crossorigin="anonymous"&gt;
+        </code> <br>
+        = integrity: ফাইলের কনটেন্ট পরিবর্তন হয়েছে কিনা যাচাই করে (নিরাপত্তা)।<br>
+        = crossorigin: অন্য ডোমেইন থেকে ফাইল লোডের নীতি নিয়ন্ত্রণ করে। <br>
+
+        <seo class="attribute-seo">SEO : নিরাপত্তা বৃদ্ধি করে, পরোক্ষভাবে SEO তে সহায়ক।SEO তে বিশ্বাসযোগ্যতা ও
+          নিরাপত্তা বৃদ্ধিতে সহায়ক।</seo> <br>
+
+        * <code>disabled</code> = কিছু ব্রাউজারে linked stylesheet অস্থায়ীভাবে বন্ধ রাখতে ব্যবহৃত হয়। ডেভেলপার টেস্টিং
+        বা JS দ্বারা থিম টগলিং-এর জন্য ব্যবহার করা যায়।<br>
+        Example -- = <code>&lt;link rel="stylesheet" href="dark-theme.css" disabled&gt;</code> <br>
+        <seo class="attribute-seo">SEO : seo তে সরাসরি প্রভাব নেই।</seo> <br>
+
+        * <code>referrerpolicy</code> = ব্রাউজার কীভাবে referrer তথ্য পাঠাবে তা নির্ধারণ করে। রিকোয়েস্টের সময় কোন
+        রেফারার তথ্য পাঠানো হবে তা নিয়ন্ত্রণ করে।<br>
+        Example -- = <code>&lt;link rel="stylesheet" href="https://cdn.example.com/style.css"
+          referrerpolicy="no-referrer"&gt;</code> <br>
+        <seo class="attribute-seo">SEO : নিরাপত্তা এবং গোপনীয়তার জন্য সহায়ক। সাইটের জন্য গুরুত্বপূর্ণ।</seo> <br>
+
+        <!--==========================
+        Example -- = <code>&lt;link &gt;</code> = <br>
+        <seo class="attribute-seo">SEO : </seo> <br>
+        ========================== -->
+        <hr>
+
+        <seo>
+          SEO : Canonical URL ডুপ্লিকেট কনটেন্ট সমস্যা রোধ করে। <br>
+          🔹 এর কাজ:
+          যখন একই কনটেন্ট বা একই রকম কনটেন্ট একাধিক URL-এ পাওয়া যায় (যেমন: /blog/html-tutorial এবং
+          /blog/html-tutorial?ref=homepage),
+          তখন গুগল বিভ্রান্ত হতে পারে কোনটা আসল পেজ। <br>
+          Canonical tag দিয়ে তুমি গুগলকে বলো: “এই URL টাকেই আসল ধরে ইনডেক্স করো।”<br>
+
+          🔹 ডুপ্লিকেট কন্টেন্ট রোধ করা মানে:
+          ধরা যাক একই আর্টিকেল তোমার সাইটে ৩টা ভিন্ন URL-এ পাওয়া যাচ্ছে — গুগল মনে করবে তুমি ৩টা আলাদা পেজে একই
+          কনটেন্ট
+          কপি করেছ (Duplicate content)।
+          এতে SEO র‌্যাঙ্ক কমে যেতে পারে। <br>
+          Canonical ট্যাগ দিয়ে গুগলকে জানানো হয় কোনটা Original Source, ফলে
+          🔸 র‌্যাঙ্ক বিভক্ত হয় না
+          🔸 SEO শক্তি এক জায়গায় কেন্দ্রীভূত থাকে।
+        </seo>
+      </span>
+    </p>
+    <!-- styye tag -->
+    <p>
+      05. <code>&lt;style&gt; ... &lt;/style&gt;</code> <strong>Style (শৈলী বা নকশা) </strong> ----- অভ্যন্তরীণ CSS
+      লিখতে ব্যবহৃত হয় ।
+    </p>
+    <!-- script tag -->
+    <p>
+      06. <code>&lt;script&gt; ... &lt;/script&gt;</code> <strong>Script (লিপি বা মূল দলিল) </strong> -----
+      জাভাস্ক্রিপ্ট কোড যুক্ত করে ।
+    </p>
+    <!-- body tag -->
+    <p>
+      08. <code>&lt;body&gt;... &lt;/body&gt;</code> <strong>Body (দেহ বা মূল কাঠামো) </strong> ----- মূল কনটেন্ট (যা
+      ইউজার দেখে)। ওয়েবপেজের মূল কনটেন্ট ধারণ করে।
+      <span>
+        bgcolor="..." -- ব্যাকগ্রাউন্ড রঙ নির্ধারণ করে (Deprecated, তবে বোঝার জন্য ভালো) । Example -- <code>&lt;body
+          bgcolor="lightblue"&gt;</code> <br>
+        background=".." -- ব্যাকগ্রাউন্ড ছবি নির্ধারণ করে (Deprecated) । Example -- <code>&lt;body
+          background="bg.jpg"&gt;</code> <br>
+        text=".." -- টেক্সটের রঙ নির্ধারণ করে (Deprecated) । Example -- <code>&lt;body text="black"&gt;</code> <br>
+        onload=".." -- পেজ লোড হওয়ার পর জাভাস্ক্রিপ্ট চালায় । Example -- <code>&lt;body onload="init()"&gt;</code> <br>
+        onunload=".." -- পেজ বন্ধ হওয়ার সময় কিছু চালায় । Example -- <code>&lt;body onunload="bye()"&gt;</code> <br>
+      </span>
+    </p>
+  </div>
+  <hr>
+  <!-- ================================================================================== -->
+  <!-- ============= (2) Semantic & Layout Tags=========================================  -->
+  <!-- ================================================================================== -->
+  <div class="Semantic&LayoutTags">
+    <h3><u>(2) Semantic & Layout Tags -- গঠন ও অর্থপূর্ণ সেকশন।</u></h3>
+    <!-- header tag -->
+    <p>
+      01. <code>&lt;header&gt; ... &lt;/header&gt;</code> ----- পৃষ্ঠার বা সেকশনের শিরোনাম অংশ নির্ধারণ করে । ওয়েব পেজ
+      বা
+      একটি নির্দিষ্ট সেকশনের উপরের অংশ নির্ধারণ করে, যেখানে সাধারণত লোগো, ন্যাভিগেশন, বা টাইটেল থাকে। <br>
+      <span>
+        <seo> SEO : &lt;header&gt; ট্যাগে সাধারণত প্রধান হেডিং &lt;h1&gt; রাখলে SEO র‍্যাঙ্কিংয়ে সাহায্য করে। </seo>
+      </span>
+    </p>
+
+    <!-- footer tag -->
+    <p>
+      02. <code>&lt;footer&gt; ... &lt;/footer&gt;</code> <strong> Footer (নিচের অংশ) </strong> ----- পেজের ফুটার অংশ
+      নির্ধারণ করে । ওয়েবপেজ বা সেকশনের নিচের অংশ (Copyright, Links, Contact) <br>
+      <span>
+        lang="en" বা lang="bn" --- এখানে কোন ভাষায় লেখা হয়েছে তা lang দিয়ে জানায়। <br>
+        Example -- <code>&lt;footer id="content" lang="bn"&gt;</code><br>
+        <seo>SEO : &lt;footer&gt; tag-এ কোম্পানির তথ্য ও লিঙ্ক রাখলে সার্চ ইঞ্জিনে বিশ্বাসযোগ্যতা বাড়ে।</seo>
+      </span>
+      </span>
+    </p>
+    <!-- main tag -->
+    <p>
+      03. <code>&lt;main&gt; ... &lt;/main&gt;</code> <strong>Main (মূল অংশ) </strong> ----- পেজের মূল কনটেন্ট এলাকা
+      নির্ধারণ করে । পৃষ্ঠার মূল কনটেন্ট অংশ নির্দেশ করে (একটি পেজে একবারই থাকা উচিত)। <br>
+      <span>
+        lang="en" বা lang="bn" --- এখানে কোন ভাষায় লেখা হয়েছে তা lang দিয়ে জানায়। <br>
+        Example -- <code>&lt;main id="content" lang="bn"&gt;</code> <br>
+        <seo>SEO : সার্চ ইঞ্জিন &lt;main&gt; ট্যাগের কনটেন্টকেই সবচেয়ে গুরুত্বপূর্ণ কনটেন্ট হিসেবে বিবেচনা করে।</seo>
+      </span>
+    </p>
+    <!-- section tag -->
+    <p>
+      04. <code>&lt;section&gt; ... &lt;/section&gt;</code> <strong>Section (বিভাগ) </strong> ----- ওয়েব পেজকে
+      অর্থপূর্ণ সেকশন এ ভাগ করতে ব্যবহৃত হয়।
+      (যেমন Introduction, Features, Testimonials ইত্যাদি)। পেজের সেকশন বা অংশ নির্ধারণ করে । <br>
+      <span>
+        aria-labelledby --- রিন রিডারদের জানায় কোন heading এই section-এর জন্য প্রযোজ্য । <br>
+        Example -- <code>&lt;section id="about" aria-labelledby="about-title"&gt;</code> <br>
+        <seo>SEO : প্রত্যেক &lt;section&gt;-এ উপযুক্ত heading (&lt;h2&gt;, &lt;h2&gt;) ব্যবহার করো — এটি র‍্যাঙ্কিং
+          উন্নত করে।</seo>
+      </span>
+    </p>
+    <!-- article tag -->
+    <p>
+      05. <code>&lt;article&gt; ... &lt;/article&gt;</code> <strong>Article (নিবন্ধ বা অনুচ্ছেদ) </strong> ----- একটি
+      স্বতন্ত্র স্বাধীন কনটেন্ট বা আর্টিকেল বোঝায় । যে কনটেন্ট একা দাঁড়াতে পারে (যেমন ব্লগ পোস্ট, নিউজ আর্টিকেল) — তার
+      জন্য ব্যবহৃত। স্বতন্ত্র লেখা বা ব্লগ পোস্টের মতো
+      কনটেন্টের জন্য ব্যবহৃত হয়।
+      <span>
+        lang="en" বা lang="bn" --- এখানে কোন ভাষায় লেখা হয়েছে তা lang দিয়ে জানায়। Example -- <code>&lt;article
+          id="content" lang="bn"&gt;</code><br>
+        data-* --- custom ডেটা সংরক্ষণে ব্যবহৃত (JS দিয়ে পড়া যায়) Example -- <code>&lt;article id="post1"
+          data-author="Al Mohasin"&gt; &lt;p&gt;Example Article&lt;/p&gt; &lt;article&gt; </code> <br>
+        <seo>SEO : &lt;article&gt; গুগলকে জানায় এটি একটি সম্পূর্ণ, স্বাধীন বিষয়বস্তু। ভালোভাবে ট্যাগ করা আর্টিকেল বেশি
+          ইনডেক্স হয়।</seo>
+      </span>
+    </p>
+    <!-- aside tag -->
+    <p>
+      06. <code>&lt;aside&gt; ... &lt;/aside&gt;</code> <strong>Aside (পার্শ্ব তথ্য sidebar) </strong> ----- মূল
+      কনটেন্টের পাশে অতিরিক্ত তথ্য দেখায় । মূল কনটেন্টের বাইরে অতিরিক্ত বা সম্পর্কিত তথ্য (যেমন বিজ্ঞাপন, টিপস, লিংক)
+      রাখে। <br>
+      <span>
+        lang="en" বা lang="bn" --- এখানে কোন ভাষায় লেখা হয়েছে তা lang দিয়ে জানায়। Example -- <code>&lt;aside
+          id="content" lang="bn"&gt;</code><br>
+        <seo>SEO : মূল কনটেন্টের সাথে সম্পর্কিত সাইড তথ্য প্রদান করলে user experience উন্নত হয়।</seo>
+      </span>
+    </p>
+    <!-- div tag -->
+    <p>
+      07. <code>&lt;div&gt; ... &lt;/div&gt;</code> <strong>Division (অংশ) </strong> ----- সাধারণ ব্লক কন্টেইনার ।
+      গঠনমূলক বা স্টাইলিং উদ্দেশ্যে ব্যবহৃত ব্লক লেভেল কন্টেইনার। এটি “non-semantic”, তাই অর্থ প্রকাশ করে না — শুধু
+      গ্রুপিংয়ের জন্য। ওয়েবপেজে ব্লক লেভেল ডিভিশন তৈরি করে । বড় বড় অংশকে ভাগ করার জন্য Container element হিসেবে ব্যবহৃত
+      হয়।
+      <span>
+        hidden --- এলিমেন্টটি লুকিয়ে রাখে Example <code>&lt;div hidden data-role="main"&gt;</code> <br>
+        data-* --- কাস্টম তথ্য সংরক্ষণে ব্যবহৃত। Example <code>&lt;div hidden data-role="main"&gt;</code> <br>
+        <seo>SEO : অতিরিক্ত &lt;div&gt; ব্যবহার করলে HTML অগোছালো হয়। অর্থপূর্ণ ট্যাগ যেমন &lt;section&gt;,
+          &lt;article&gt; ব্যবহার করা ‍ উত্তম।
+        </seo>
+      </span>
+    </p>
+    <!-- span tag -->
+    <p>
+      08. <code>&lt;span&gt; ... &lt;/span&gt;</code> <small>inline tag</small> ----- inline লেভেল ডিভিশন তৈরি করে।
+      টেক্সটের ছোট অংশে স্টাইল বা আচরণ প্রয়োগ করতে ব্যবহৃত হয় (Inline element)। <br>
+      <span>
+        <seo>SEO : SEO তে প্রভাব নেই, কিন্তু keyword highlight করতে উপকারী।</seo>
+      </span>
+    </p>
+    <!-- details tag -->
+    <p>
+      09. <code> &lt;details&gt; ... &lt;/details&gt;</code> <strong>Details (বিস্তারিত) </strong> ----- Expandable
+      Content Box এক্সপ্যান্ড/কল্যাপস করা যায় এমন কনটেন্ট রাখে। বিস্তারিত তথ্য লুকিয়ে রাখা ও ক্লিক করলে দেখানোর জন্য
+      ব্যবহৃত। <br>
+      <span>
+        <seo>SEO : Google &lt;details&gt; ট্যাগের ভিতরের কনটেন্টও ক্রল করে — তাই এটি SEO-ফ্রেন্ডলি।</seo>
+      </span>
+    </p>
+    <!-- summary tag -->
+    <p>
+      10. <code>&lt;summary&gt; ... &lt;/summary&gt;</code> <strong>Summary (সারাংশ বা বিস্তারিতের শিরোনাম) </strong>
+      <small>inline tag</small> ----- &lt;details&gt; এর শিরোনাম হিসেবে কাজ করে ।
+      &lt;details&gt; ট্যাগের প্রথম দৃশ্যমান অংশ হিসেবে কাজ করে — যেখানে ক্লিক করলে বিস্তারিত তথ্য খুলে যায়। <br>
+      <span>
+        <seo>
+          SEO : সঠিকভাবে ব্যবহার করলে FAQ বা Q&A ব্লকে রিচ রেজাল্টে সাহায্য করতে পারে।
+        </seo>
+      </span>
+    </p>
+  </div>
+  <hr>
+  <!-- ================================================================================== -->
+  <!-- ============= (3) Text & Formatting Tags ========================================  -->
+  <!-- ================================================================================== -->
+  <div class="Text&FormattingTags">
+    <h3><u>(3) Text & Formatting Tags -- গঠন ও অর্থপূর্ণ সেকশন</u></h3>
+    <!-- h tag -->
+    <p>
+      **. <code> &lt;h1&gt; ... &lt;/h1&gt;</code> থেকে <code> &lt;h6&gt; ... &lt;/h6&gt; </code> ----- বিভিন্ন লেভেলের
+      শিরোনাম (heading) তৈরি করে।
+      <span>
+        <code>&lt;h1&gt; ... &lt;h1&gt;</code> --- পেজের মূল শিরোনাম। এক পেজে সাধারণত একবারই ব্যবহার করা উচিত। <seo>SEO
+          : সর্বাধিক গুরুত্বপূর্ণ। সার্চ ইঞ্জিনকে বলে দেয় “এই পেজের মূল বিষয় কী।”</seo> <br>
+        <code>&lt;h2&gt; ... &lt;h2&gt;</code> --- প্রধান সেকশন বা অধ্যায়ের শিরোনাম। <seo>SEO : দ্বিতীয় গুরুত্বপূর্ণ।
+          কন্টেন্টকে লজিকালি ভাগ করে দেয়, SEO তে উপকার করে।</seo> <br>
+        <code>&lt;h3&gt; ... &lt;h3&gt;</code> --- h2 এর সাবসেকশন (উপ-উপ শিরোনাম) বোঝাতে। <seo>SEO : তৃতীয় গুরুত্বপূর্ণ।
+          সাবসেকশন ব্যাখ্যা করে। আরও ভালো কন্টেন্ট সংগঠন তৈরি করে।</seo> <br>
+        <code>&lt;h4&gt; ... &lt;h4&gt;</code> --- h3 এর নিচে ছোট বিষয় বোঝাতে। আরও ছোট উপ-শিরোনাম। <seo>SEO : মাঝারি
+          গুরুত্বপূর্ণ। সাবসেকশন ব্যাখ্যা করে। আরও ভালো কন্টেন্ট সংগঠন তৈরি করে।</seo> <br>
+        <code>&lt;h5&gt; ... &lt;h5&gt;</code> --- ছোট সাবহেডিং। আরও ছোট উপ-শিরোনাম। <seo>SEO : কম গুরুত্ব। SEO তে
+          সামান্য ভূমিকা, তবে পাঠযোগ্যতা বাড়ায়।</seo> <br>
+        <code>&lt;h6&gt; ... &lt;h6&gt;</code> --- ছোট রেফারেন্স বা ফুটনোট। আরও ছোট উপ-শিরোনাম। <seo>SEO : সর্বনিম্ন
+          গুরুত্ব। খুবই ক্ষুদ্র ভূমিকা, তবে কনটেন্ট সংগঠিত রাখে।</seo> <br>
+      </span>
+    </p>
+    <!-- p tag  -->
+    <p>
+      01. <code> &lt;p&gt; ... &lt;/p&gt;</code> <strong>Paragraph (অনুচ্ছেদ)</strong> ----- প্যারাগ্রাফ তৈরি করে ।
+      <span>
+        <seo>SEO : প্যারাগ্রাফ কনটেন্ট স্ক্যান ও ইনডেক্স করতে সাহায্য করে।</seo>
+      </span>
+    </p>
+    <!-- b tag -->
+    <p>
+      02. <code> &lt;b&gt; ... &lt;/b&gt;</code> <strong>Bold (দৃষ্টিগত জোর দেওয়া টেক্সট)</strong> <small>inline
+        tag</small> ----- টেক্সটকে bold করে । <br>
+      <span>
+        এই ট্যাগের কোনো বিশেষ অ্যাট্রিবিউট নেই। শুধু global attributes (যেমন class, id, style) ব্যবহার করা যায়। <br>
+        <seo>SEO : seo তে সরাসরি প্রভাব নেই। তবে পাঠকের চোখে গুরুত্বপূর্ণ শব্দ হাইলাইট করে।</seo>
+      </span>
+      </span>
+    </p>
+    <!-- strong tag -->
+    <p>
+      03. <code>&lt;strong&gt; ... &lt;/strong&gt;</code> <strong>Semantic Bold (গুরুত্বপূর্ণ টেক্সট)</strong>
+      <small>inline tag</small> ----- গুরুত্বপূর্ণ টেক্সট নির্দেশ করে (SEO-তে গুরুত্ব পায়)
+      ।<br>
+      <span>
+        এই ট্যাগের কোনো বিশেষ অ্যাট্রিবিউট নেই। শুধু global attributes (যেমন class, id, style) ব্যবহার করা যায়। <br>
+        <seo>SEO : seo সার্চ ইঞ্জিন “Strong” ট্যাগের মধ্যে থাকা শব্দকে বিশেষ গুরুত্ব দেয়।</seo>
+      </span>
+    </p>
+    <p>
+      04. <code> &lt;i&gt; ... &lt;/i&gt;</code> <strong> Italic</strong> <small>inline tag</small> ----- টেক্সটকে
+      italic
+      করে । স্টাইলগত উদ্দেশ্যে, যেমন বিদেশি শব্দ, টেকনিক্যাল টার্ম ইত্যাদি।
+      <span>
+        এই ট্যাগের কোনো বিশেষ অ্যাট্রিবিউট নেই। শুধু global attributes (যেমন class, id, style) ব্যবহার করা যায়। <br>
+        <seo>SEO : seo তে বিশেষ ভূমিকা নেই।</seo>
+      </span>
+    </p>
+    <!-- em tag -->
+    <p>
+      05. <code> &lt;em&gt; ... &lt;/em&gt;</code> <strong>Emphasized Text (জোর দিয়ে বলা)</strong> <small>inline
+        tag</small> ----- টেক্সটে গুরুত্ব বা জোর বোঝায়। অর্থগতভাবে জোর দেওয়া টেক্সট বোঝায়। স্ক্রিন রিডারও এটি জোর দিয়ে
+      পড়ে।
+      <span>
+        এই ট্যাগের কোনো বিশেষ অ্যাট্রিবিউট নেই। শুধু global attributes (যেমন class, id, style) ব্যবহার করা যায়। <br>
+        <seo>SEO : seo strong tag -এর মতোই গুরুত্বপূর্ণ। সার্চ ইঞ্জিন বুঝে এটি জোর দেওয়া শব্দ।</seo>
+      </span>
+    </p>
+    <!-- mark tag -->
+    <p>
+      06. <code> &lt;mark&gt; ... &lt;/mark&gt;</code> <strong>Highlighted (দৃষ্টিগোচর করা) </strong> <small>inline
+        tag</small> ----- text হাইলাইট করে।
+      <span>
+        এই ট্যাগের কোনো বিশেষ অ্যাট্রিবিউট নেই। শুধু global attributes (যেমন class, id, style) ব্যবহার করা যায়। <br>
+        <seo>SEO : হাইলাইট করা শব্দ পাঠকের নজর কাড়ে; বিশেষভাবে কীওয়ার্ডে কাজে লাগে।</seo>
+      </span>
+    </p>
+    <!-- small tag -->
+    <p>
+      07. <code>&lt;small&gt; ... &lt;/small&gt;</code> <small>inline tag</small> ----- টেক্সটকে ছোট করে দেখায় ।
+      <span>
+        এই ট্যাগের কোনো বিশেষ অ্যাট্রিবিউট নেই। শুধু global attributes (যেমন class, id, style) ব্যবহার করা যায়। <br>
+        <seo>SEO : seo তে প্রভাব কম, তবে ইউজার এক্সপেরিয়েন্স বাড়ায়।</seo>
+      </span>
+    </p>
+    <!-- del tag -->
+    <p>
+      08. <code> &lt;del&gt; ... &lt;/del&gt;</code> <strong>Deleted (মুছে ফেলা টেক্সট)</strong> <small>inline
+        tag</small>
+      ----- মুছে দেওয়া টেক্সট বোঝায় (strike-through) । পুরনো বা পরিবর্তিত কনটেন্ট বোঝাতে ব্যবহৃত।
+      <span>
+        cite কোন সোর্স থেকে মুছে ফেলা হয়েছে তা বোঝায় ।<br>
+        datetime কখন পরিবর্তন হয়েছে তা নির্ধারণ করে । Example-- <code>&lt;del datetime="2025-11-01"&gt; ...
+          &lt;/del&gt;</code> <br>
+        <seo>SEO : কনটেন্ট আপডেট হলে সার্চ ইঞ্জিন বুঝতে পারে পুরনো অংশ মুছে গেছে।</seo>
+      </span>
+    </p>
+    <!-- ins tag -->
+    <p>
+      10. <code> &lt;ins&gt; ... &lt;/ins&gt;</code> <strong>Inserted Text (নতুন যুক্ত টেক্সট)</strong> <small>inline
+        tag</small> ----- নতুন বা আপডেট করা সংযোজনকৃত text বোঝায় ।
+      <span>
+        cite=".." পরিবর্তনের সোর্স।
+        datetime=".." কবে যোগ হয়েছে তা নির্দেশ করে। <br>
+        <seo>SEO : নতুন কনটেন্ট বোঝাতে সাহায্য করে। Example-- <code>&lt;ins datetime="2025-11-02"&gt; ...
+            &lt;/ins&gt;</code>
+        </seo>
+      </span>
+    </p>
+    <!-- sup tag -->
+    <p>
+      11. <code> &lt;sup&gt; ... &lt;/sup&gt;</code> <strong>Superscript (শীর্ষদেশে লিখনযুক্ত) </strong> <small>inline
+        tag</small> ----- টেক্সটকে উপরের দিকে ছোট আকারে দেখায়। গাণিতিক ঘাত বা সূচক বোঝাতে ব্যবহৃত।
+      <span>
+        এই ট্যাগের কোনো বিশেষ অ্যাট্রিবিউট নেই। শুধু global attributes (যেমন class, id, style) ব্যবহার করা যায়। <br>
+        <seo>
+          SEO : একাডেমিক ও টেকনিক্যাল কনটেন্টে উপকারী।
+        </seo>
+      </span>
+    </p>
+    <!-- sub tag -->
+    <p>
+      12. <code> &lt;sub&gt; ... &lt;/sub&gt;</code> <strong>Subscript (নিম্ন লিখিত) </strong> <small>inline tag</small>
+      ----- টেক্সটকে নিচের দিকে ছোট আকারে দেখায়।
+      রাসায়নিক বা গাণিতিক সূত্রে নিচের সংখ্যা দেখাতে ব্যবহৃত।
+      <span>
+        এই ট্যাগের কোনো বিশেষ অ্যাট্রিবিউট নেই। শুধু global attributes (যেমন class, id, style) ব্যবহার করা যায়। <br>
+        <seo>
+          SEO : বিজ্ঞান বিষয়ক কনটেন্টে ভালো প্রভাব।
+        </seo>
+      </span>
+    </p>
+    <!-- u tag -->
+    <p>
+      13. <code> &lt;u&gt; ... &lt;/u&gt;</code> <strong>Underline (নিম্নরেখা)</strong> <small>inline tag</small> -----
+      টেক্সটের নিচে দাগ দেয় ।
+      <span>
+        এই ট্যাগের কোনো বিশেষ অ্যাট্রিবিউট নেই। শুধু global attributes (যেমন class, id, style) ব্যবহার করা যায়। <br>
+        <seo>SEO : শুধুমাত্র স্টাইলের জন্য; SEO তে প্রভাব নেই।</seo>
+      </span>
+    </p>
+    <!-- abbr tag -->
+    <p>
+      14. <code> &lt;abbr&gt; ... &lt;/abbr&gt;</code> <strong class="full-meaning">Abbreviation
+        (সংক্ষিপ্ত রূপ)</strong> <small>inline tag</small> ----- সংক্ষিপ্ত শব্দের পূর্ণরূপ বোঝাতে। সংক্ষিপ্ত রূপের পূর্ণ
+      অর্থ দেয় (tooltip সহ) ।
+      <span>
+        Example -- <code>&lt;abbr title="Cascading Style Sheets"&gt;CSS&lt;/abbr&gt;</code>
+        Output- <abbr title="Cascading Style Sheets">CSS</abbr> <br>
+        <seo>
+          SEO : স্ক্রিন রিডার-বান্ধব ও SEO-friendly।
+        </seo>
+      </span>
+    </p>
+    <!-- cite tag -->
+    <p>
+      15. <code> &lt;cite&gt; ... &lt;/cite&gt;</code><strong>Citation (উদ্ধৃতি বা
+        সূত্র)</strong> <small>inline tag</small> ----- কোনো বই, ওয়েবসাইট বা উৎসের নাম, নিবন্ধ বা কাজের নাম বোঝাতে
+      ব্যবহৃত
+      ।
+      <span>
+        এই ট্যাগের কোনো বিশেষ অ্যাট্রিবিউট নেই। শুধু global attributes (যেমন class, id, style) ব্যবহার করা যায়। output
+        text italic দেখায়<br>
+        <seo>
+          SEO : সার্চ ইঞ্জিন উৎস বোঝে, যা credibility বাড়ায়।
+        </seo>
+      </span>
+    </p>
+  </div>
+  <hr>
+  <!-- ================================================================================== -->
+  <!-- ============= (4) Link & Navigation Tags ========================================  -->
+  <!-- ================================================================================== -->
+  <h3><u>(4) Link & Navigation Tags</u></h3>
+  <div class="Link&NavigationTags">
+    <!-- a tag (anchor tag) -->
+    <p>
+      1. <code>&lt;a&gt; ... &lt;/a&gt;</code><strong> Anchor (নোঙ্গর)</strong> ----- অন্য পেজ বা
+      সেকশনে লিংক তৈরি করে। ওয়েবপেজে লিংক (Hyperlink) তৈরি করে। এটি টেক্সট, ইমেজ, বা অন্য এলিমেন্টে ব্যবহার করা যায়।
+      <span>
+        href = লিংকের ঠিকানা নির্ধারণ করে। <code>&lt;a href="about.html"&gt;</code>
+        <seo>SEO : Anchor text সার্চ ইঞ্জিনে keyword signal দেয়</seo> <br>
+        target = লিংক কোথায় খুলবে। <code>&lt;a target="_self/_blank/_parent/_top"&gt;</code>
+        <seo>SEO : ইউজার এক্সপেরিয়েন্স প্রভাবিত করে।</seo> <br>
+        title = লিংকে hover করলে tooltip দেখায়। <code>&lt;a href="home.html" title="Go to Home Page"&gt;</code>
+        <seo>SEO : keyword সহকারে দিলে SEO তে সহায়ক।</seo> <br>
+        rel = লিংক ও বর্তমান পেজের সম্পর্ক বোঝায়। <code>&lt;a rel="nofollow/noopener/sponsored/ugc"&gt;</code>
+        <seo>SEO : seo সিগন্যাল দেয়।</seo> <br>
+        download = ফাইল ডাউনলোড করায়। <code>&lt;a href="file.pdf" download&gt;</code>
+        <seo>SEO : সরাসরি ডাউনলোড সক্ষম করে।</seo> <br>
+        hreflang = লিংকের ভাষা নির্দেশ করে। <code>&lt;a href="index-fr.html" hreflang="fr"&gt;</code>
+        <seo>SEO : বহুভাষিক seo তে উপকারী।</seo> <br>
+        type = ফাইলের MIME টাইপ জানায় (MIME-Multipurpose Internet Mail Extension - বহুমুখী ইন্টারনেট মেইল এক্সটেনশন)।
+        <code>&lt;a href="file.pdf" type="application/pdf"&gt;</code>
+        <seo>SEO : সার্ভার ও বট বোঝে কনটেন্ট টাইপ।</seo> <br>
+        <seo>
+          SEO extra tips : <br>
+          * লিংক টেক্সটের (Anchor Text) মধ্যে প্রাসঙ্গিক কিওয়ার্ড ব্যবহার করো। যেমন — “Click Here” না লিখে “Learn HTML
+          Step by Step” লেখো। <br>
+          * rel="nofollow" ব্যবহার করো যখন বাহ্যিক লিংক ট্রাস্টযোগ্য নয়। <br>
+          * target="_blank" ব্যবহার করলে সবসময় rel="noopener noreferrer" দাও নিরাপত্তার জন্য।
+        </seo> <br>
+      </span>
+    </p>
+    <!-- nav tag -->
+    <p>
+      2. <code>&lt;nav&gt; ... &lt;/nav&gt;</code> <strong>Navigation (খাল)</strong> ----- ন্যাভিগেশন মেনু নির্ধারণ করে।
+      ওয়েবসাইটের মূল Nagigation section তৈরি করে। যেমন — Menubar, Footer menu, বা গুরুত্বপূর্ণ লিংকের তালিকা।
+      <span>
+        aria-label -- স্ক্রিন রিডারদের জানায় — এই ন্যাভিগেশন কী ধরনের (যেমন main menu) । Example -- <code>&lt;nav
+          aria-label="Main Menu"&gt;</code> <br>
+        nav নিজে বিশেষ কোনো অ্যাট্রিবিউট বহন করে না, তবে ভিতরে থাকা a ট্যাগের অ্যাট্রিবিউট থাকে। <br>
+        <seo>
+          SEO : * সার্চ ইঞ্জিন nav ট্যাগ দেখে বুঝতে পারে কোন অংশটি main navigation menu । <br>
+          * এটি internal linking structure উন্নত করে। <br>
+          * Crawlability ও site hierarchy বাড়ায়।
+        </seo>
+      </span>
+    </p>
+
+  </div>
+  <hr>
+  <!-- =================================
+  <p>
+    0. <code> &lt;b&gt; ... &lt;/b&gt;</code> <strong>Bold (দৃষ্টিগত জোর দেওয়া টেক্সট)</strong> <small>inline
+      tag</small> ----- টেক্সটকে bold করে । <br>
+    <span>
+      এই ট্যাগের কোনো বিশেষ অ্যাট্রিবিউট নেই। শুধু global attributes (যেমন class, id, style) ব্যবহার করা যায়। <br>
+      <seo>SEO : seo তে সরাসরি প্রভাব নেই। তবে পাঠকের চোখে গুরুত্বপূর্ণ শব্দ হাইলাইট করে।</seo>
+    </span>
+    </span>
+  </p>
+  =================================== -->
+
+  <p><b>************************************************************</b></p>
+
+  <p> 27. &lt;figure&gt; ... &lt;/figure&gt; ----- ইমেজ বা চার্টসহ কোনো মিডিয়া ব্লক রাখে ।</p>
+  <p> 28. &lt;figcaption&gt; ... &lt;/figcaption&gt; ----- &lt;figure&gt; এর জন্য ক্যাপশন দেয় ।</p>
+  <p>***************************</p>
+  <p> 29. &lt;table&gt; ... &lt;/table&gt; ----- টেবিল তৈরি করে ।</p>
+  <p> 30. &lt;tr&gt; ... &lt;/tr&gt; ----- টেবিলের এক সারি নির্ধারণ করে ।</p>
+  <p> 31. &lt;th&gt; ... &lt;/th&gt; ----- টেবিলের হেডার সেল নির্ধারণ করে ।</p>
+  <p> 32. &lt;td&gt; ... &lt;/td&gt; ----- টেবিলের সাধারণ সেল নির্ধারণ করে ।</p>
+  <p> 33. &lt;thead&gt; ... &lt;/thead&gt; ----- টেবিলের হেডার অংশ ।</p>
+  <p> 34. &lt;tbody&gt; ... &lt;/tbody&gt; ----- টেবিলের মূল অংশ ।</p>
+  <p> 35. &lt;tfoot&gt; ... &lt;/tfoot&gt; ----- টেবিলের ফুটার অংশ ।</p>
+  <p>***************************</p>
+  <p> 36. &lt;ul&gt; ... &lt;/ul&gt; ----- আনঅর্ডারড (ডট-বুলেট) লিস্ট তৈরি করে ।</p>
+  <p> 37. &lt;ol&gt; ... &lt;/ol&gt; ----- অর্ডারড (নাম্বার) লিস্ট তৈরি করে ।</p>
+  <p> 38. &lt;li&gt; ... &lt;/li&gt; ----- লিস্টের প্রতিটি আইটেম ।</p>
+  <p> 39. &lt;dl&gt; ... &lt;/dl&gt; ----- Definition list শুরু করে ।</p>
+  <p> 40. &lt;dt&gt; ... &lt;/dt&gt; ----- Definition term (শব্দ) ।</p>
+  <p> 41. &lt;dd&gt; ... &lt;/dd&gt; ----- Definition এর বর্ণনা ।</p>
+  <p>***************************</p>
+  <p> 42. &lt;form&gt; ... &lt;/form&gt; ----- ইউজার ইনপুট নেওয়ার ফর্ম তৈরি করে ।</p>
+  <p> 43. &lt;label&gt; ... &lt;/label&gt; ----- ইনপুট ফিল্ডের জন্য লেবেল দেয় ।</p>
+  <p> 44. &lt;textarea&gt; ... &lt;/textarea&gt; ----- বড় ইনপুট এরিয়া তৈরি করে ।</p>
+  <p> 45. &lt;select&gt; ... &lt;/select&gt; ----- ড্রপডাউন লিস্ট তৈরি করে ।</p>
+  <p> 46. &lt;option&gt; ... &lt;/option&gt; ----- ড্রপডাউনের প্রতিটি অপশন ।</p>
+  <p> 47. &lt;button&gt; ... &lt;/button&gt; ----- ক্লিকযোগ্য বাটন তৈরি করে ।</p>
+  <p>***************************</p>
+  <p> 49. &lt;video&gt; ... &lt;/video&gt; ----- ভিডিও যুক্ত করতে ব্যবহৃত হয় ।</p>
+  <p> 50. &lt;audio&gt; ... &lt;/audio&gt; ----- অডিও যুক্ত করতে ব্যবহৃত হয় ।</p>
+  <p> 51. &lt;object&gt; ... &lt;/object&gt; ----- এক্সটারনাল অবজেক্ট (যেমন ফ্ল্যাশ, পিডিএফ) যুক্ত করে ।</p>
+  <p> 52. &lt;canvas&gt; ... &lt;/canvas&gt; ----- গ্রাফিক্স ও অ্যানিমেশন আঁকতে ব্যবহৃত হয় ।</p>
+  <p> 53. &lt;svg&gt; ... &lt;/svg&gt; ----- ভেক্টর গ্রাফিক্স (লাইন, শেপ ইত্যাদি) দেখায় ।</p>
+  <p> 54. &lt;iframe&gt; ... &lt;/iframe&gt; ----- অন্য ওয়েবপেজ এমবেড করে ।</p>
+  <p>***************************</p>
+  <p> 56. &lt;noscript&gt; ... &lt;/noscript&gt; ----- যখন জাভাস্ক্রিপ্ট বন্ধ থাকে তখন বিকল্প কনটেন্ট দেখায় ।</p>
+  <p> 61. &lt;time&gt; ... &lt;/time&gt; ----- সময় বা তারিখ নির্দেশ করে ।</p>
+  <p> 62. &lt;progress&gt; ... &lt;/progress&gt; ----- কাজের অগ্রগতি দেখায় ।</p>
+  <p> 63. &lt;meter&gt; ... &lt;/meter&gt; ----- নির্দিষ্ট মানের পরিমাপ (যেমন: স্কোর, রেটিং) দেখায় ।</p>
+  <p>***************************</p>
+  <p> 64. &lt;q&gt; ... &lt;/q&gt; ----- ছোট কোটেশন (short quotation) প্রদর্শন করে ।</p>
+  <p> 65. &lt;blockquote&gt; ... &lt;/blockquote&gt; ----- বড় উদ্ধৃতি প্রদর্শন করে ।</p>
+  <p> 66. &lt;code&gt; ... &lt;/code&gt; ----- কোড স্নিপেট দেখায় ।</p>
+  <p> 67. &lt;pre&gt; ... &lt;/pre&gt; ----- প্রি-ফরম্যাটেড টেক্সট (যেমন কোড) দেখায় ।</p>
+  <p> 68. &lt;kbd&gt; ... &lt;/kbd&gt; ----- কীবোর্ড ইনপুট বোঝায় ।</p>
+  <p> 69. &lt;samp&gt; ... &lt;/samp&gt; ----- প্রোগ্রাম আউটপুট বোঝায় ।</p>
+  <p> 70. &lt;var&gt; ... &lt;/var&gt; ----- কোনো ভ্যারিয়েবল নির্দেশ করে ।</p>
+  <p> 73. &lt;address&gt; ... &lt;/address&gt; ----- যোগাযোগের তথ্য দেখায় ।</p>
+  <p> 74. &lt;bdi&gt; ... &lt;/bdi&gt; ----- দ্বিমুখী টেক্সট আলাদা করে রাখে ।</p>
+  <p> 75. &lt;bdo&gt; ... &lt;/bdo&gt; ----- টেক্সটের লেখার দিক পরিবর্তন করে ।</p>
+  <p> 76. &lt;data&gt; ... &lt;/data&gt; ----- কোনো টেক্সটের সাথে মান যুক্ত করে ।</p>
+  <p> 77. &lt;output&gt; ... &lt;/output&gt; ----- ফর্মের ফলাফল দেখায় ।</p>
+  <p>***************************</p>
+  <p>***************************</p>
+  <!-- ========== SINGLE TAGS SECTION ========== -->
+  <h3>Single ট্যাগের ব্যবহার ও ব্যাখ্যা :</h3>
+  <p> 01. <code> &lt;area&gt;</code> ----- &lt;map&gt; ট্যাগের ভিতরে ইমেজের নির্দিষ্ট অংশে লিঙ্ক তৈরি করতে, clickable
+    করতে ব্যবহৃত
+    হয়। । <seo>SEO : প্রত্যেক area তে অবশ্যই alt ব্যবহার করা উচিত — এটি accessibility ও SEO দুটোই উন্নত করে।</seo>
+  </p>
+  <p> 02. <code>&lt;base&gt;</code> ----- একটি ওয়েবপেজে সমস্ত রিলেটিভ লিংকের বেস URL নির্ধারণ করে। ডকুমেন্টে ব্যবহৃত
+    সব relative
+    link এর জন্য base path নির্ধারণ করে। <seo>SEO : Canonical বা URL কাঠামো নিয়ন্ত্রণে সহায়ক।</seo>
+  </p>
+  <p> 03. <code>&lt;br&gt;</code> ----- টেক্সটের মধ্যে লাইন ব্রেক (নতুন লাইন) দেয়। শুধু প্রয়োজনে ব্যবহার করো,
+    অতিরিক্ত br SEO-কে ক্ষতি করতে পারে। লেআউটের জন্য CSS ব্যবহার করো। ।</p>
+  <p> 04. <code> &lt;col&gt;</code> ----- টেবিলের &lt;colgroup&gt; এর ভিতরে কলামের স্টাইল নির্ধারণ করে। নির্দিষ্ট
+    কলামে স্টাইল বা অ্যাট্রিবিউট প্রয়োগ করে। <seo>SEO : টেবিল ডেটা গঠন উন্নত করে, data readability
+      বাড়ায়।</seo>
+  </p>
+  <p> 05. <code>&lt;embed&gt; </code> ----- অন্য কোনো ফাইল (PDF, ভিডিও, অডিও,
+    Flash) ওয়েব পেজে এম্বেড করতে ব্যবহৃত। <seo>SEO : সার্চ ইঞ্জিন embed করা কনটেন্ট পড়তে পারে না, তাই বিকল্প টেক্সট
+      বা বর্ণনা যোগ করা উচিত।</seo>
+  </p>
+  <p> 06. <code> &lt;hr&gt;</code> ----- একটি horizontal line বা সেকশন ডিভাইডার তৈরি করে। ।</p>
+  <!-- img tag -->
+  <p>
+    07. <code> &lt;img&gt;</code> ----- ওয়েবপেজে ইমেজ প্রদর্শন করে ।
+    <span>
+      Example --<code> &lt;img src="image.jpg" alt="বাংলা ব্লগের লোগো"&gt;</code>
+      <seo>SEO : Google Image Search বুঝতে পারে ছবিটি কী বিষয়ের । alt টেক্সট অবশ্যই দাও — এটি SEO এবং Screen Reader
+        উভয়ের জন্য গুরুত্বপূর্ণ।</seo>
+    </span>
+  </p>
+  <!-- input tag -->
+  <p> 08. <code> &lt;input&gt;</code> ----- ফর্মে ইউজার ইনপুট ফিল্ড তৈরি করে (যেমন টেক্সট, পাসওয়ার্ড, বাটন ইত্যাদি)।
+    <seo>SEO : Form data SEO-তে সরাসরি প্রভাব ফেলে না, তবে ভালো UX conversion বাড়ায়।</seo>
+  </p>
+  <!-- source tag -->
+  <p>
+    11. <code> &lt;source&gt;</code> ----- &lt;audio&gt; বা &lt;video&gt; ট্যাগের জন্য একাধিক সোর্স ফাইল নির্ধারণ
+    করে। <seo>SEO : বিভিন্ন ফাইল ফরম্যাট দিয়ে মিডিয়া compatibility বাড়ানো যায়।</seo>
+  </p>
+  <!-- track tag -->
+  <p> 12. <code> &lt;track&gt;</code> ----- ভিডিও বা অডিওতে সাবটাইটেল বা ক্যাপশন যোগ করতে ব্যবহৃত হয়। <seo>SEO :
+      সাবটাইটেল
+      accessibility বাড়ায় এবং ইনডেক্সিং উন্নত করে।</seo>
+  </p>
+  <!-- wbr tag -->
+  <p> 13. <code> &lt;wbr&gt;</code> ----- টেক্সটে কোথায় লাইন ব্রেক করা যাবে সেটা নির্দেশ করে। <seo>SEO :Responsive
+      টেক্সট ভাঙার জন্য ব্যবহার করা যায়, SEO তে তেমন প্রভাব নেই কিন্তু UX ভালো রাখে।</seo>
+  </p>
+  <!-- param tag -->
+  <p>
+    14. <code> &lt;param&gt; </code> ----- &lt;object&gt: ট্যাগের জন্য প্যারামিটার সেট বা নির্ধারণ করে। অবজেক্টে
+    সেটিংস যোগ করে । <seo> SEO : সাধারণত seo তে প্রভাব নেই, কিন্তু accessibility তে সহায়ক।</seo>
+  </p>
+  <!-- <p> 0. &lt;&gt; ----- ।</p> -->
+  <!-- <p> 0. &lt;&gt; ----- ।</p> -->
+
+  <p>***************************</p>
+  <p>***************************</p>
+  <h3>HTML Global Attributes (সব ট্যাগে ব্যবহার করা যায়) :</h3>
+  <p> id ----- একটি ইউনিক পরিচয় দেয়, জাভাস্ক্রিপ্ট বা CSS থেকে নির্দিষ্ট এলিমেন্ট সিলেক্ট করতে ব্যবহৃত হয়। [
+    Example:
+    (p id="intro") ..... (/p) ]</p>
+  <p> class ----- CSS বা JavaScript থেকে একাধিক এলিমেন্ট সিলেক্ট করার জন্য ব্যবহৃত হয় ।</p>
+  <p> style ----- ইনলাইন CSS ব্যবহার করতে। <mark>[ Example: (p style="color:blue;") ..... (/p) ]</mark></p>
+  <p> title ----- ট্যাগে হোভার করলে টুলটিপ দেখায়। <mark>[ Example: (p title="This is tooltip") ..... (/p) ]</mark>
+  </p>
+  <p> lang ----- টেক্সটের ভাষা নির্দেশ করে। <mark>[ Example: (html lang="bn") ..... (/html) ]</mark> </p>
+  <p> dir ----- টেক্সটের দিক নির্দেশ করে (ltr বা rtl) ।</p>
+  <p> hidden ----- এলিমেন্টটিকে পেজে লুকিয়ে রাখে । <mark>[ Example: (p hidden) ..... (/p) ]</mark> </p>
+  <p> draggable ----- কোনো উপাদান ড্র্যাগ করা যাবে কিনা নির্ধারণ করে । <mark>[ Example: (p draggable="true") .....
+      (/p)
+      ]</mark> </p>
+  <p> contenteditable ----- ইউজার সেই এলিমেন্টের কনটেন্ট এডিট করতে পারবে। <mark>[ Example: (p contenteditable="true")
+      ..... (/p) ]</mark></p>
+  <p> tabindex ----- কীবোর্ডে ট্যাব প্রেস করলে কোন ক্রমে ফোকাস আসবে তা নির্ধারণ করে। <mark>[ (input tabindex="1")
+      ]</mark></p>
+  <p> data-* ----- কাস্টম ডেটা স্টোর করতে (JavaScript এ ব্যবহারের জন্য) । <mark>[ Example: (div data-user="102") .....
+      (/div) ]</mark></p>
+  <p> spellcheck ----- বানান পরীক্ষা সক্রিয় বা বন্ধ করে । <mark>[ Example: (textarea spellcheck="false">) .....
+      (/textarea) ]</mark></p>
+  <p> accesskey ----- কীবোর্ড শর্টকাট অ্যাসাইন করে। <mark>[ Example: (button accesskey="s") ..... (/button) ] </mark>
+  </p>
+  <p> translate ----- ব্রাউজার টেক্সট অনুবাদ করবে কিনা তা নির্ধারণ করে। <mark>[ Example: (p translate="no") ..... (/p)
+      ]</mark></p>
+  <p> role ----- স্ক্রিনরিডার বা অ্যাক্সেসিবিলিটির জন্য এলিমেন্টের ভূমিকা নির্ধারণ করে। <mark>[ Example: (nav
+      role="navigation") ..... (/nav) ] </mark></p>
+  <p>***************************</p>
+  <p>***************************</p>
+  <h3>HTML Element-Specific (Special) Attributes (কিছু কিছু ট্যাগে ব্যবহার করা যায়) :-</h3>
+
+  <p> href ----- লিঙ্কের ঠিকানা নির্ধারণ করে । <mark>[ Example: (a href="https://example.com") ..... (/a) ]</mark></p>
+  <p> target ----- লিঙ্ক কোথায় খুলবে (যেমন _blank)। <mark>[ Example: (a href="#" target="_blank") ..... (/a) ]</mark>
+  </p>
+  <p> src ----- ছবির সোর্স নির্ধারণ করে। ।<mark>[ Example: (img src="pic.jpg" alt="Image") ]</mark></p>
+  <p> alt ----- বিকল্প টেক্সট দেখায় যদি ছবি লোড না হয়। ।<mark>[ Example: () ..... (/) ]</mark></p>
+  <p> src ----- ছবির সোর্স নির্ধারণ করে। । <mark>[ Example: (img src="x.jpg" alt="No Image") ]</mark></p>
+  <p> src ----- এমবেড পেজের ঠিকানা। । <mark>[ Example: (iframe src="https://example.com") ..... (/iframe) ]</mark></p>
+  <p> src ----- বাহ্যিক জাভাস্ক্রিপ্ট ফাইল লোড করে। । <mark>[ Example: (script src="app.js") (/script) ]</mark></p>
+  <p> width/height ----- ছবির আকার নির্ধারণ করে । <mark>[ Example: (img src="x.jpg" width="200") ]</mark></p>
+  <p> type ----- ইনপুট ফিল্ডের ধরন যেমন text, password, email। । <mark>[ Example: (input type="email") ]</mark></p>
+  <p> placeholder ----- ফিল্ডের ভিতরে নির্দেশনা দেয়। । <mark>[ Example: (nput placeholder="Enter name") ]</mark></p>
+  <p> value ----- ডিফল্ট মান নির্ধারণ করে। । <mark>[ Example: (input value="Bangladesh") ]</mark></p>
+  <p> required ----- ইনপুট বাধ্যতামূলক করে। । <mark>[ Example: (input required) ]</mark></p>
+  <p> disabled ----- বাটন নিষ্ক্রিয় করে। । <mark>[ Example: (button disabled) .....(/button) ]</mark></p>
+  <p> action ----- ডেটা কোথায় পাঠাবে তা নির্ধারণ করে। । <mark>[ Example: (form action="submit.php") ..... (/form)
+      ]</mark></p>
+  <p> method ----- HTTP মেথড নির্ধারণ করে (GET বা POST)। । <mark>[ Example: (form method="post") ..... (/form)
+      ]</mark>
+  </p>
+  <p> autoplay ----- ভিডিও অটো-প্লে হয় । <mark>[ Example: (video autoplay) ..... (/video) ]</mark></p>
+  <p> loop ----- অডিও বা ভিডিও পুনরাবৃত্তি হয়। । <mark>[ Example: (video loop) ..... (/video) ]</mark></p>
+  <p> multiple ----- একাধিক অপশন সিলেক্ট করা যায়। । <mark>[ Example: (select multiple) ..... (/select) ]</mark></p>
+  <p> for ----- ইনপুটের সাথে যুক্ত করে। । <mark>[ Example: (label for="name") ..... (/label) ]</mark></p>
+  <p> border ----- টেবিলের বর্ডার নির্ধারণ করে (HTML5 এ CSS দ্বারা করা উচিত)। । <mark>[ Example: (table border="1")
+      ..... (/table) ]</mark></p>
+  <p> rel ----- সম্পর্ক নির্দেশ করে (যেমন stylesheet) । <mark>[ Example: (link rel="stylesheet" href="style.css")
+      ]</mark></p>
+  <p> charset / name / content ----- মেটাডেটা সেট করে। । <mark>[ Example: (meta charset="UTF-8") ]</mark></p>
+
+  <hr>
+  <div class="extra-tips">
+    <!-- <seo> -->
+    <h3>অতিরিক্ত SEO-friendly টিপস (সব HTML প্রজেক্টে রাখার মতো):</h3>
+    <p>
+      ✅ প্রতিটি পেজে একটাই h1 রাখো (প্রধান শিরোনাম) । <br>
+      ✅ প্রতিটি img এর জন্য অর্থবহ alt ব্যবহার করো । <br>
+      ✅ meta name="description" প্রতিটি পেজে ইউনিক রাখো । <br>
+      ✅ URLs ছোট, বোধগম্য এবং কিওয়ার্ডসহ রাখো । <br>
+      ✅ Semantic ট্যাগ ব্যবহার করো — article, section, header tag ইত্যাদি । <br>
+      ✅ মোবাইল-ফ্রেন্ডলি ডিজাইনের জন্য meta name="viewport" ব্যবহার করো । <br>
+      ✅ পেজ লোডিং দ্রুত রাখো (compress image, async scripts) । <br>
+      ✅ Body Tag-এ Semantic Structure অনুযায়ী কনটেন্ট সাজানো SEO উন্নত করে <br>
+      🔹 Semantic Structure মানে যে tag গুলোকে বোঝায়: <code>body, header , nav, main, article, aside, footer</code> এই
+      ট্যাগগুলো শুধু স্টাইল নয়, অর্থও প্রকাশ করে। <br>
+      🔹 SEO তে এর উপকারিতা: <br>
+      <span style="background-color: inherit;">
+        header -- পেজ বা সেকশনের উপরের অংশ -- সার্চ ইঞ্জিন বুঝতে পারে এটি শিরোনাম বা ব্র্যান্ড অংশ । <br>
+        nav -- ন্যাভিগেশন লিঙ্কসমূহ -- সাইটের লিংক স্ট্রাকচার বুঝতে সহায়তা করে । <br>
+        main -- মূল কনটেন্ট -- সার্চ ইঞ্জিন জানে এখানে আসল কনটেন্ট রয়েছে । <br>
+        article -- স্বাধীন আর্টিকেল বা ব্লগ -- কনটেন্ট গুগল জানে এটা একক কনটেন্ট ইউনিট । <br>
+        aside -- অতিরিক্ত তথ্য বা রিলেটেড লিংক -- প্রধান কনটেন্ট থেকে আলাদা করে বোঝে । <br>
+        footer -- নিচের অংশ -- (যোগাযোগ, কপিরাইট ইত্যাদি) কনটেন্টের সমাপ্তি চিহ্নিত করে । <br>
+        <b>*** ফলাফল: * সার্চ ইঞ্জিন পেজটি ভালোভাবে বোঝে * রিচ স্নিপেট (Rich Results) পেতে সাহায্য করে *
+          অ্যাক্সেসিবিলিটি (Screen reader) উন্নত হয় * SEO স্কোর বাড়ে </b>
+      </span>
+
+    </p>
+    <!-- </seo> -->
+  </div>
+  <br><br><br>
+  <table>
+    <colgroup>
+      <col span="2" style="background-color:red">
+      <col span="3" style="background-color:blue">
+      <col span="1" style="background-color:yellow">
+    </colgroup>
+    <tr>
+      <th>Country1</th>
+      <th>Country2</th>
+      <th>Country3</th>
+      <th>Country4</th>
+      <th>Country5</th>
+      <th>Country6</th>
+      <th>Country7</th>
+      <th>Country8</th>
+    </tr>
+    </tr>
+    </tr>
+  </table>
+
+  <!-- =============================================================
+  <div class="code-output-section">
+    <div class="code-section">
+      <code>
+        <pre>
+          &lt;header&gt;
+            &lt;h1&gt;My Website&lt;/h1&gt;
+            &lt;nav&gt;
+              &lt;a href="#home"&gt;Home&lt;/a&gt; 
+              &lt;a href="#about"&gt;About&lt;/a&gt; 
+              &lt;a href="#contact"&gt;Contact&lt;/a&gt;
+            &lt;/nav&gt;
+          &lt;/header&gt;
+        </pre>
+      </code>
+    </div>
+    <div class="output-section"></div>
+  </div>
+  =============================================================-->
+
+  <!-- <p> a ----- । <mark>[ Example: () ..... (/) ]</mark></p> -->
+  <!-- <p> a ----- । <mark>[ Example: () ..... (/) ]</mark></p> -->
+  <!-- <p> id ----- ।</p> -->
+  <!-- <p> id ----- ।</p> -->
+  <!-- <mark>[ Example: (p hidden) ..... (/p) ]</mark> -->
+  <!-- <p> 1. &lt; html &gt; ... &lt;/ html &gt; --- </p> -->
+
+
+</body>
+
+</html>
